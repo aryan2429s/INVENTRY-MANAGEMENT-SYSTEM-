@@ -1,0 +1,2 @@
+# INVENTRY-MANAGEMENT-SYSTEM-
+Its an inventry 
